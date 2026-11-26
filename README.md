@@ -1,4 +1,4 @@
-# COVID-19 Global Data Analysis — Project 2
+# COVID-19 Global Data Analysis 
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
